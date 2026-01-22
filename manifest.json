@@ -1,0 +1,9 @@
+{
+  "id": "leader-key",
+  "name": "Leader Key",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "VS Code-like key sequences (Cmd+K followed by another key) for quick commands",
+  "author": "",
+  "isDesktopOnly": true
+}

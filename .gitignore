@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Build (keep main.js for releases)
+# main.js
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# npm
+npm-debug.log*

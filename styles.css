@@ -1,0 +1,40 @@
+.leader-key-status.leader-key-waiting {
+  color: var(--text-accent);
+  font-weight: bold;
+  animation: leader-key-pulse 0.5s ease-in-out infinite;
+}
+
+@keyframes leader-key-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.leader-key-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1em;
+}
+
+.leader-key-table th,
+.leader-key-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.leader-key-table th {
+  font-weight: bold;
+  background-color: var(--background-secondary);
+}
+
+.leader-key-table tr:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.leader-key-mappings {
+  margin-bottom: 1em;
+}
